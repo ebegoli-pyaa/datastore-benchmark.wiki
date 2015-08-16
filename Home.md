@@ -29,6 +29,20 @@ I want to see if one should use Spark for this, or Postgres, or something else. 
 
 ### Dataset
 
+#### Encounter Dataset
+
+1. Patient Table
+
+Size: 
+
+2. Physician
+Size:
+
+3. Facility
+Size:
+
+4. Encounter
+
 ### Queries
 
 ## Results
