@@ -15,7 +15,17 @@ I want to see if one should use Spark for this, or Postgres, or something else. 
  
 5. Structural Optimizations
 
+#### References:
+
+### MongoDB
+
+#### References:
+
+[MongoDD real time analytics](https://www.mongodb.com/use-cases/real-time-analytics)
+
 ## Test Environments 
+
+### Single Machine
 
 1. Basic EC2
 
@@ -24,6 +34,8 @@ I want to see if one should use Spark for this, or Postgres, or something else. 
 3. High RAM
 
 4. High I/O and RAM
+
+### Cluster
 
 ## Benchmarks - Data and Analysis
 
@@ -47,4 +59,12 @@ Size:
 
 ## Results
 
-## Future Work
+## References
+
+### Open Source and Community Versions of Analytic Databases and Extensions
+
+1. Druid.IO for Analytic Loads, [link](http://druid.io/blog/2011/04/30/introducing-druid.html) 
+
+2. CitusDB cstore_fdw, [link](https://www.citusdata.com/citus-products/cstore-fdw/cstore-fdw-quick-start-guide), [github](https://github.com/citusdata/cstore_fdw)
+
+3. Infobright Community Edition, [link](https://www.infobright.com/index.php/community-2/)
