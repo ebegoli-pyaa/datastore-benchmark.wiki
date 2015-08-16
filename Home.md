@@ -17,6 +17,20 @@ I want to see if one should use Spark for this, or Postgres, or something else. 
 
 ## Test Environments 
 
+1. Basic EC2
+
+2. High I/O Machine
+
+3. High RAM
+
+4. High I/O and RAM
+
 ## Benchmarks - Data and Analysis
+
+### Dataset
+
+### Queries
+
+## Results
 
 ## Future Work
